@@ -145,7 +145,6 @@ const projects = [
     image: asset("abo-cohort-cover.jpg"),
     gallery: [
       asset("abo-cohort-cover.jpg"),
-      asset("abo-data-cleaning-workflow.jpg"),
       asset("eastern-diet-poster-structure.jpg"),
     ],
     zh: {
@@ -269,14 +268,6 @@ const galleryItems = [
     privacy: "public",
     zh: { title: "美好生活队列研究封面", type: "Project Deck" },
     en: { title: "Better Life Cohort Cover", type: "Project Deck" },
-  },
-  {
-    id: "abo-cleaning",
-    project: "cohort",
-    image: asset("abo-data-cleaning-workflow.jpg"),
-    privacy: "public",
-    zh: { title: "队列数据清洗思路", type: "Data Workflow" },
-    en: { title: "Cohort Data Cleaning Workflow", type: "Data Workflow" },
   },
   {
     id: "abo-style",
